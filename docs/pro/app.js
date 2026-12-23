@@ -1,6 +1,6 @@
 (function () {
   // Set these after the Gumroad membership product is created (Gumroad product page > product_id).
-  const CONFIG = { productId: window.HLPRO_PRODUCT_ID || '', buyUrl: window.HLPRO_BUY_URL || 'https://jihyunan.gumroad.com/l/hangul-lint-pro' };
+  const CONFIG = { productId: window.HLPRO_PRODUCT_ID || '', buyUrl: window.HLPRO_BUY_URL || 'https://studioyeodan.gumroad.com/l/hangul-lint-pro' };
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   let store; try { store = window.localStorage; store.getItem('x'); } catch (e) { store = { getItem: () => null, setItem() { }, removeItem() { } }; }
